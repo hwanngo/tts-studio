@@ -86,7 +86,7 @@ No release version, RPC, HTTP interface, or Core/Worker isolation invariant chan
 
 ## Reviewed Action pins
 
-Each release tag was resolved through GitHub's upstream commit API on 2026-09-14; all seven
+Each release tag was resolved through GitHub's upstream commit API on 2026-12-26; all seven
 commits reported verification.verified=true. Review included the upstream release identity,
 commit message, and required workflow inputs. This is provenance verification, not a claim of
 an independent full source audit.
