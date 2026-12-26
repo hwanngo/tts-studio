@@ -1,8 +1,10 @@
 name: Security scanning
 
 on:
+  # A change that only touches docs has nothing to build or test.
   push:
     branches: [main]
+    paths-ignore: ['**.md', 'docs/**', 'LICENSE*']
   schedule:
     - cron: '41 3 * * 4'
   workflow_dispatch:
