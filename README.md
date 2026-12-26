@@ -1,3 +1,5 @@
+<img src="web/src/favicon.svg" alt="TTS Studio logo" width="96" height="96">
+
 # TTS Studio
 
 TTS Studio is a local-first, cross-platform text-to-speech application. A FastAPI Core owns the

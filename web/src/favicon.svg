@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-label="TTS Studio">
+  <!-- A T whose stem is the loudest bar of a waveform -->
+  <rect width="96" height="96" rx="20" fill="#0C0A09"/>
+  <g stroke-width="9" stroke-linecap="round">
+    <path stroke="#F5F5F5" d="M20 24h56M48 24v52"/>
+    <path stroke="#3898EC" d="M20 46v8M34 42v20M62 42v20M76 46v8"/>
+  </g>
+</svg>
