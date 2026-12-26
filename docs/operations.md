@@ -179,7 +179,7 @@ false-positive dismissal in GitHub. Treat an alert that cannot be reproduced as 
 data flow or credential provenance is understood.
 
 The cache-pinned VieNeu hardware definition is `.github/workflows/vieneu-hardware.yml`. It is
-scheduled weekly or may be manually dispatched, never runs for pull requests, and requires all four
+manually dispatched only, never runs on a schedule or for pull requests, and requires all four
 runner labels: `self-hosted`, `linux`, `x64`, and `tts-studio-vieneu-hardware`. A controlled runner
 must be provisioned with the exact `/var/lib/tts-studio/vieneu-cache` directory and regular
 `.vieneu-model-cache-marker`, Python 3.14, `uv`, and the offline locked Python dependencies before

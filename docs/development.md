@@ -336,7 +336,7 @@ and `fp32`, runtime preset discovery, streaming cancellation, 48 kHz output, unl
 offline reload. When the installed SDK exposes the verified reference signature, it also validates
 and synthesizes from a local reference in both variants; no model or codec download is permitted.
 
-The hardware-gate definition is a distinct scheduled/manual workflow, not a pull-request check. It
+The hardware-gate definition is a distinct manual-only workflow, not a pull-request check. It
 accepts only the required `tts-studio-vieneu-hardware` self-hosted Linux x64 runner and validates
 the existing `/var/lib/tts-studio/vieneu-cache/.vieneu-model-cache-marker`, its JSON provenance,
 and every required model/codec/cloning file before using the same offline command. Cloning includes

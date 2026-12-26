@@ -1,11 +1,10 @@
 name: VieNeu hardware gate
 
 on:
-  schedule:
-    - cron: '17 4 * * 1'
   workflow_dispatch:
 
-# This workflow is intentionally never triggered by pull requests. It executes
+# This workflow is intentionally never triggered by pull requests or a
+# schedule: without an online runner, a scheduled run only queues until it is cancelled. It executes
 # only on the controlled runner that owns the pre-provisioned offline cache.
 permissions:
   contents: read
